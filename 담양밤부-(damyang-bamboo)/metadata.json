@@ -1,0 +1,6 @@
+{
+  "name": "담양밤부 (Damyang Bamboo)",
+  "description": "프렌치 프로방스 감성의 나만의 작은 대나무숲 — 담양 대나무 화분, DIY 키트, 생분해 화분 & 3D 필라멘트 프리미엄 브랜드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
